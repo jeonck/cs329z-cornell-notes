@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS329Z Cornell Notes</title>
+  <meta name="description" content="Metacognitive Cornell notes for Stanford CS329Z Engineering AI Agents (Autumn 2026), in English and Korean.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">CS329Z · Cornell</a>
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ko" aria-pressed="false">한</button>
+    </div>
+    <button type="button" class="toggle" id="cover-toggle" aria-pressed="false"><span id="cover-label">Cover notes</span></button>
+    <button type="button" class="btn" id="btn-export">Export</button>
+    <label class="btn"><span id="btn-import-label">Import</span><input type="file" id="btn-import" accept="application/json,.json"></label>
+    <button type="button" class="btn" id="btn-reset">Reset</button>
+  </header>
+
+  <div class="layout" id="top">
+    <aside class="side">
+      <p id="toc-title">Contents</p>
+      <nav id="toc"></nav>
+    </aside>
+    <main>
+      <section class="hero">
+        <h1 id="site-title">CS329Z Cornell Notes</h1>
+        <p id="site-sub"></p>
+      </section>
+      <section class="panel" id="how"></section>
+      <section class="panel" id="dashboard"></section>
+      <section class="panel" id="map"></section>
+      <div id="units"></div>
+      <section class="panel" id="fact"></section>
+    </main>
+  </div>
+
+  <footer class="site"><p id="footer-text"></p></footer>
+  <noscript><p style="text-align:center">This page needs JavaScript. · 이 페이지는 자바스크립트가 필요합니다.</p></noscript>
+
+  <script src="data/notes-a.js"></script>
+  <script src="data/notes-b.js"></script>
+  <script src="data/notes-c.js"></script>
+  <script src="data/meta.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
